@@ -10,3 +10,8 @@
 
 # _**#DataBaseSchema**_![#4]
 ![#Scheam](https://github.com/WaleedDotPSU/Financial-planning-and-investment-advisory/assets/152602281/63011640-4428-4660-ae26-03cf06fa438a)
+
+_**# ClassDigram:**_
+![#ClassDigram](https://github.com/WaleedDotPSU/Financial-planning-and-investment-advisory/assets/152602281/f8300074-f35d-46e6-80fb-8c8d8cd784d6)
+
+
