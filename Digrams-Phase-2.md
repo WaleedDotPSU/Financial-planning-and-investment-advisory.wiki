@@ -7,3 +7,6 @@
 
 # _**#6: As a user, I need to be able to stop an investment and regrand my return (loss/profit) at any time I desire:**_
 ![#3](https://github.com/WaleedDotPSU/Financial-planning-and-investment-advisory/assets/152602281/319c80e4-4e23-4c76-8ccb-1cf0897f48bd)
+
+# _**#DataBaseSchema**_![#4]
+![#Scheam](https://github.com/WaleedDotPSU/Financial-planning-and-investment-advisory/assets/152602281/63011640-4428-4660-ae26-03cf06fa438a)
