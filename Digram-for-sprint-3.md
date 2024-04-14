@@ -13,10 +13,13 @@ Sequence and Class Digram:
 ![9](https://github.com/WaleedDotPSU/Financial-planning-and-investment-advisory/assets/152602281/5b7238cd-2328-42b7-b74d-f2f414de4c7c)
 
 
-**#combaind**
+**# sequence digram combaind**
+
 ![all](https://github.com/WaleedDotPSU/Financial-planning-and-investment-advisory/assets/152602281/ab481f1b-8426-4bc2-910c-5cbf86e50f10)
 
 
 **#class digram combined**
+
+
 ![class digram for all 789](https://github.com/WaleedDotPSU/Financial-planning-and-investment-advisory/assets/152602281/c870c9e4-b9d0-461e-9626-f227f5b0cc16)
 
